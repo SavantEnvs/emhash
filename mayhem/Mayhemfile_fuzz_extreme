@@ -1,0 +1,7 @@
+project: savantenvs/emhash
+target: fuzz_extreme
+
+cmds:
+  - cmd: /mayhem/fuzz_extreme
+    libfuzzer: true
+    timeout: 10

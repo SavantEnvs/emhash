@@ -1,0 +1,7 @@
+project: savantenvs/emhash
+target: fuzz_lru
+
+cmds:
+  - cmd: /mayhem/fuzz_lru
+    libfuzzer: true
+    timeout: 10

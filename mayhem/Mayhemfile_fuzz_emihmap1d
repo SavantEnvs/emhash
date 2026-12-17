@@ -1,0 +1,7 @@
+project: savantenvs/emhash
+target: fuzz_emihmap1d
+
+cmds:
+  - cmd: /mayhem/fuzz_emihmap1d
+    libfuzzer: true
+    timeout: 10
